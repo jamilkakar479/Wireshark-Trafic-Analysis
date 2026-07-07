@@ -26,47 +26,6 @@ A production-grade, object-oriented network packet forensics engine and automate
 
 ---
 
-## 🛡️ Badges
-
----
-
-## 📌 Table of Contents
-
-1. [Project Overview](https://www.google.com/search?q=%23-project-overview)
-2. [Features](https://www.google.com/search?q=%23-features)
-3. [Project Architecture](https://www.google.com/search?q=%23-project-architecture)
-4. [Technology Stack](https://www.google.com/search?q=%23-technology-stack)
-5. [Installation](https://www.google.com/search?q=%23-installation)
-6. [Requirements](https://www.google.com/search?q=%23-requirements)
-7. [Configuration](https://www.google.com/search?q=%23-configuration)
-8. [Usage](https://www.google.com/search?q=%23-usage)
-9. [Screenshots](https://www.google.com/search?q=%23-screenshots)
-10. [Project Workflow](https://www.google.com/search?q=%23-project-workflow)
-11. [Folder Explanation](https://www.google.com/search?q=%23-folder-explanation)
-12. [Example Output](https://www.google.com/search?q=%23-example-output)
-13. [Logging](https://www.google.com/search?q=%23-logging)
-14. [Error Handling](https://www.google.com/search?q=%23-error-handling)
-15. [Security Features](https://www.google.com/search?q=%23-security-features)
-16. [Performance](https://www.google.com/search?q=%23-performance)
-17. [Testing](https://www.google.com/search?q=%23-testing)
-18. [Future Improvements](https://www.google.com/search?q=%23-future-improvements)
-19. [Contributing](https://www.google.com/search?q=%23-contributing)
-20. [Coding Standards](https://www.google.com/search?q=%23-coding-standards)
-21. [Git Workflow](https://www.google.com/search?q=%23-git-workflow)
-22. [Deployment](https://www.google.com/search?q=%23-deployment)
-23. [Troubleshooting](https://www.google.com/search?q=%23-troubleshooting)
-24. [FAQ](https://www.google.com/search?q=%23-faq)
-25. [License](https://www.google.com/search?q=%23-license)
-26. [Acknowledgements](https://www.google.com/search?q=%23-acknowledgements)
-27. [Author](https://www.google.com/search?q=%23-author)
-28. [Support](https://www.google.com/search?q=%23-support)
-29. [Star History](https://www.google.com/search?q=%23-star-history)
-30. [Release Notes & Changelog](https://www.google.com/search?q=%23-release-notes--changelog)
-31. [Citation](https://www.google.com/search?q=%23-citation)
-32. [Disclaimer](https://www.google.com/search?q=%23-disclaimer)
-
----
-
 ## 🔍 Project Overview
 
 ### What the Project Is
@@ -82,12 +41,6 @@ Manual packet analysis using interactive desktop GUIs is inefficient when dealin
 * **Scalability Bottlenecks:** Replaces slower GUI workflows with fast, reproducible command-line data processing pipelines.
 * **Threat Detection Latency:** Identifies signs of malicious network activity (such as port scans, ARP manipulation, and flooding) within massive PCAP data piles.
 * **Reporting Silos:** Converts raw binary network flows into audit-ready PDFs, structured JSON strings, and database-friendly CSV files.
-
-### Who Should Use It
-
-This framework is built for Cybersecurity Students, SOC Analysts, Network Engineers, and Incident Responders looking for a programmatic way to parse, analyze, and document capture files.
-
----
 
 ## ✨ Features
 
@@ -122,12 +75,6 @@ Wireshark-Traffic-Analysis/
 
 ```
 
-### Folder Directory Breakdown
-
-* `python_scripts/`: Houses the main object-oriented Python scripts containing the application logic, parsing algorithms, validation loops, and analytics code.
-* `docs/`: Holds modular documentation resources, practical training lab manuals, and career interview prep banks.
-
----
 
 ## 💻 Technology Stack
 
@@ -254,9 +201,6 @@ python python_scripts/security_engine.py --input captures/suspicious_traffic.pca
 
 ---
 
-## 🖼️ Screenshots
-
-This section outlines where visual metrics and terminal assets should be placed within your repository documentation workflow.
 
 ### 1. Network Telemetry Ingestion View
 
@@ -328,18 +272,6 @@ When the threat analysis engine encounters an active network scan or anomaly pat
 
 ---
 
-## 📝 Logging
-
-The framework features a structured runtime logging system driven by Python's standard `logging` library. Messages are written to both standard output and an independent file named `logs/analysis_engine.log`.
-
-```text
-2026-07-03 15:20:10,142 [INFO] Engine initialized successfully. Parsing configuration profiles.
-2026-07-03 15:20:11,580 [WARNING] Interface en0 failed promiscuous capability verification. Falling back to default modes.
-2026-07-03 15:20:15,894 [ALERT] Host 10.0.0.14 breached packet limits. Active flood detected: 1450 PPS.
-
-```
-
----
 
 ## 🛠️ Error Handling
 
