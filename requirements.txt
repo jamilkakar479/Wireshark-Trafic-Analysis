@@ -1,0 +1,21 @@
+# ==============================================================================
+# Wireshark Traffic Analysis Engine - Core Requirements Specification
+# Operational Target: Python >= 3.12
+# ==============================================================================
+
+# Packet Ingestion & Parsing Engines
+scapy==2.6.1
+pyshark==0.6
+
+# Data Processing & Numerical Analysis
+pandas==2.2.2
+numpy==2.0.0
+
+# Mathematical Visualization & Plotting Engine
+matplotlib==3.9.0
+
+# Structural System Document Compilation
+reportlab==4.2.2
+
+# Typing and Standard Formatting Extensions
+typing-extensions==4.12.2
